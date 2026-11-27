@@ -1,0 +1,9 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "distantdetails.mixin",
+  "plugin": "distanttweaks.MixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["IrisPipelineMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
