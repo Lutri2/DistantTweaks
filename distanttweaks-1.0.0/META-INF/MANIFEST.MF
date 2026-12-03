@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+MixinConfigs: distanttweaks.mixins.json
+Created-By: 21.0.12.1 (Ubuntu)
+

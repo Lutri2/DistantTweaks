@@ -1,0 +1,97 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="LGPLv3"
+
+[[mods]]
+modId="distanttweaks"
+version="1.0.0"
+displayName="Distant Tweaks"
+logoFile="distanttweaks_logo.png"
+authors="Built with Claude by Lutri"
+displayTest="IGNORE_ALL_VERSION"
+description='''
+Makes things show up properly in Distant Horizons terrain. Current Features:
+ - Immersive Vehicles aircraft (flying and parked) beyond render distance.
+ - Airport Lighting blocks at their real size.
+ - PictureCam Pictures
+ - FramedBlocks and Create / Copycats+ copycat blocks drawn as the block they are dressed up as.
+ - Works with Photon shaders.
+'''
+
+[[dependencies.distanttweaks]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.distanttweaks]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1]"
+    ordering="NONE"
+    side="BOTH"
+
+# Required. Made for Distant Horizons 3.3.3.
+[[dependencies.distanttweaks]]
+    modId="distanthorizons"
+    mandatory=true
+    versionRange="[3.3.3]"
+    ordering="AFTER"
+    side="CLIENT"
+
+# Optional: aircraft part. Made for Immersive Vehicles 24.0.0.
+[[dependencies.distanttweaks]]
+    modId="mts"
+    mandatory=false
+    versionRange="[24.0.0]"
+    ordering="AFTER"
+    side="BOTH"
+
+# Optional: Airport Lighting part. Made for Airport Lighting (Mass Island's Airfields) 1.2.
+[[dependencies.distanttweaks]]
+    modId="mass_island_airfields"
+    mandatory=false
+    versionRange="[1.2]"
+    ordering="AFTER"
+    side="CLIENT"
+
+# Optional: pictures part. Made for PictureCam 1.20.1-1.0.20.
+[[dependencies.distanttweaks]]
+    modId="picturecam"
+    mandatory=false
+    versionRange="[1.20.1-1.0.20-picturecam]"
+    ordering="AFTER"
+    side="CLIENT"
+
+# Optional: Photon shader fix. Made for Oculus 1.8.0.
+[[dependencies.distanttweaks]]
+    modId="oculus"
+    mandatory=false
+    versionRange="[1.8.0]"
+    ordering="AFTER"
+    side="CLIENT"
+
+# Optional: FramedBlocks part. Made for FramedBlocks 9.4.3.
+[[dependencies.distanttweaks]]
+    modId="framedblocks"
+    mandatory=false
+    versionRange="[9.4.3]"
+    ordering="AFTER"
+    side="BOTH"
+
+# Optional: copycat part. Made for Create 6.0.8.
+[[dependencies.distanttweaks]]
+    modId="create"
+    mandatory=false
+    versionRange="[6.0.8]"
+    ordering="AFTER"
+    side="BOTH"
+
+# Optional: Copycats+ part. Made for Create: Copycats+ 3.0.7.
+[[dependencies.distanttweaks]]
+    modId="copycats"
+    mandatory=false
+    versionRange="[3.0.7+mc.1.20.1-forge]"
+    ordering="AFTER"
+    side="BOTH"
